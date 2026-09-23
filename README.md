@@ -1,4 +1,4 @@
-# b6-2 — AI 기반 Git 커밋/PR 자동 생성기
+# b3-2 — AI 기반 Git 커밋/PR 자동 생성기
 
 Git 변경 사항(`git status`, `git diff`)을 AI API에 전달하여 커밋 메시지와 PR 초안을 자동 생성하는 Python CLI 도구.
 
@@ -142,7 +142,7 @@ feat: 커밋/PR 자동 생성 기능 추가
 ## 파일 구조
 
 ```
-codyssey-b6-2/
+codyssey-b3-2/
 ├── main.py           # CLI 진입점 (commit / pr 서브커맨드)
 ├── git_collector.py  # git status/diff 수집 및 안전 모드 처리
 ├── ai_client.py      # OpenRouter API 호출 및 예외 처리
@@ -190,8 +190,8 @@ AI가 생성한 커밋/PR 텍스트는 초안이며, **반드시 사용자가 �
 
 ### 보너스 1 — 실제 리포지토리 PR 적용
 
-**대상 리포지토리**: [codyssey-b6-1](https://github.com/VectorSophie/codyssey-b6-1)  
-**PR**: https://github.com/VectorSophie/codyssey-b6-1/pull/1
+**대상 리포지토리**: [codyssey-b3-1](https://github.com/VectorSophie/codyssey-b3-1)  
+**PR**: https://github.com/VectorSophie/codyssey-b3-1/pull/1
 
 **변경 내용**: `scripts/provision.sh` + `scripts/teardown.sh` 추가  
 → AWS 인프라(VPC/EC2/SG) 20개 이상의 CLI 명령을 단일 스크립트로 자동화
